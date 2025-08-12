@@ -1,0 +1,4 @@
+rootProject.name = 'homework27_task_2'
+include 'db'
+include 'api'
+include 'service'
